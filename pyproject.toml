@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools >= 61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faroe"
+requires-python = ">=3.8"
+dynamic = ["version"]
+
+[tool.setuptools]
+packages = ["faroe"]
+
+[tool.setuptools.dynamic]
+version = {attr = "faroe.__version__"} 
